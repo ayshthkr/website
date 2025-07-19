@@ -5,7 +5,7 @@ import Link from "next/link";
 const links = {
   Github: "https://github.com/ayshthkr",
   LinkedIn: "https://www.linkedin.com/in/ayshthkr",
-  Resume: "https://privatestorer.blob.core.windows.net/resumes/Ayush_Thakur_TnP_Resume.pdf",
+  Resume: "/resume.pdf",
   Twitter: "https://x.com/ayshthkr",
   Instagram: "https://www.instagram.com/ayshthkr",
   Figma: "https://www.figma.com/community/file/1512516746727590640/designs",
